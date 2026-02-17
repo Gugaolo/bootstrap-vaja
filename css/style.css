@@ -1,0 +1,28 @@
+﻿.hero-img {
+  height: 70vh;
+  min-height: 380px;
+  object-fit: cover;
+}
+
+.hero-overlay {
+  background-color: rgba(0, 0, 0, 0.45);
+  max-width: 680px;
+}
+
+.section-img {
+  height: 220px;
+  object-fit: cover;
+  width: 100%;
+}
+
+.chef-img {
+  height: 260px;
+  object-fit: cover;
+}
+
+@media (max-width: 767.98px) {
+  .hero-img {
+    height: 55vh;
+    min-height: 320px;
+  }
+}

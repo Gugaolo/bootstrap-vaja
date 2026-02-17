@@ -1,0 +1,110 @@
+﻿<!doctype html>
+<html lang="sl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Festival Ulicnih Okusov | Kontakt</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <i class="bi bi-egg-fried fs-4"></i>
+        <span>Festival Ulicnih Okusov</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Preklopi navigacijo">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Domov</a></li>
+          <li class="nav-item"><a class="nav-link" href="o-festivalu.html">O festivalu</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container py-5">
+    <div class="row g-4">
+      <div class="col-lg-7">
+        <div class="p-4 border rounded-3 h-100">
+          <h1 class="h2 mb-4">Rezerviraj mizo</h1>
+          <form id="reservationForm" class="needs-validation" novalidate>
+            <div class="mb-3">
+              <label for="fullName" class="form-label">Ime in priimek</label>
+              <input type="text" class="form-control" id="fullName" name="fullName" required>
+              <div class="invalid-feedback">Vnesi ime in priimek.</div>
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label">Email</label>
+              <input type="email" class="form-control" id="email" name="email" required>
+              <div class="invalid-feedback">Vnesi veljaven email naslov.</div>
+            </div>
+            <div class="mb-3">
+              <label for="guests" class="form-label">Stevilo oseb</label>
+              <select class="form-select" id="guests" name="guests" required>
+                <option value="">Izberi...</option>
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+                <option>5</option>
+                <option>6</option>
+                <option>7</option>
+                <option>8</option>
+              </select>
+              <div class="invalid-feedback">Izberi stevilo oseb.</div>
+            </div>
+            <div class="mb-4">
+              <label for="dateTime" class="form-label">Datum in ura</label>
+              <input type="datetime-local" class="form-control" id="dateTime" name="dateTime" required>
+              <div class="invalid-feedback">Izberi datum in uro.</div>
+            </div>
+            <button type="submit" class="btn btn-primary">Poslji</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="col-lg-5">
+        <div class="p-4 border rounded-3 mb-4">
+          <h2 class="h4 mb-3">Kontaktni podatki</h2>
+          <p class="mb-2"><i class="bi bi-geo-alt-fill me-2"></i>Glavni trg 12, 1000 Ljubljana</p>
+          <p class="mb-2"><i class="bi bi-telephone-fill me-2"></i>+386 40 123 456</p>
+          <p class="mb-0"><i class="bi bi-envelope-fill me-2"></i>info@ulicni-okusi.si</p>
+        </div>
+        <div class="ratio ratio-4x3 rounded-3 overflow-hidden border">
+          <iframe
+            src="https://www.google.com/maps?q=Ljubljana&output=embed"
+            title="Lokacija festivala"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-dark text-light py-4 mt-5">
+    <div class="container">
+      <div class="row align-items-center gy-3">
+        <div class="col-md-8 text-center text-md-start">
+          <small>&copy; <span id="year"></span> Festival Ulicnih Okusov. Vse pravice pridrzane.</small>
+        </div>
+        <div class="col-md-4 text-center text-md-end">
+          <a class="text-light me-3 fs-4" href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a class="text-light me-3 fs-4" href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a class="text-light fs-4" href="#" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,159 @@
+﻿<!doctype html>
+<html lang="sl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Festival Ulicnih Okusov | Domov</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <i class="bi bi-egg-fried fs-4"></i>
+        <span>Festival Ulicnih Okusov</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Preklopi navigacijo">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Domov</a></li>
+          <li class="nav-item"><a class="nav-link" href="o-festivalu.html">O festivalu</a></li>
+          <li class="nav-item"><a class="nav-link" href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header>
+    <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active" data-bs-interval="3500">
+          <img src="img/hero-1.jpg" class="d-block w-100 hero-img" alt="Burgerji">
+          <div class="carousel-caption text-start hero-overlay rounded-3 p-3 p-md-4">
+            <h1 class="display-5 fw-bold">Najboljsi burgerji v mestu</h1>
+            <p class="lead d-none d-md-block mb-3">Lokalni ponudniki, vrhunski okusi in en vecer za pravo street food dozivetje.</p>
+            <a href="kontakt.html" class="btn btn-primary btn-lg">Rezerviraj mizo</a>
+          </div>
+        </div>
+        <div class="carousel-item" data-bs-interval="3500">
+          <img src="img/hero-2.jpg" class="d-block w-100 hero-img" alt="Azijska kuhinja">
+          <div class="carousel-caption text-start hero-overlay rounded-3 p-3 p-md-4">
+            <h2 class="display-6 fw-bold">Azijski street food</h2>
+            <p class="lead d-none d-md-block mb-3">Ramen, bao in wok specialitete pripravljene pred tabo.</p>
+            <a href="#ponujamo" class="btn btn-outline-light btn-lg">Poglej ponudbo</a>
+          </div>
+        </div>
+        <div class="carousel-item" data-bs-interval="3500">
+          <img src="img/hero-3.jpg" class="d-block w-100 hero-img" alt="Sladice">
+          <div class="carousel-caption text-start hero-overlay rounded-3 p-3 p-md-4">
+            <h2 class="display-6 fw-bold">Sladki finale vecera</h2>
+            <p class="lead d-none d-md-block mb-3">Od hrustljavih donutov do modernih mini sladic.</p>
+            <a href="#kuharji" class="btn btn-warning btn-lg">Spoznaj kuharje</a>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Prejsnja</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Naslednja</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section id="ponujamo" class="container py-5">
+      <div class="text-center mb-4">
+        <h2 class="fw-bold">Kaj ponujamo?</h2>
+      </div>
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6">
+          <article class="h-100">
+            <img src="img/hero-1.jpg" class="img-fluid rounded-3 mb-3 section-img" alt="Burgerji">
+            <h3 class="h4">Burgerji</h3>
+            <p class="mb-0">Svez pecen kruh, socni polpeti in domace omake za popoln ugriz.</p>
+          </article>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <article class="h-100">
+            <img src="img/hero-2.jpg" class="img-fluid rounded-3 mb-3 section-img" alt="Azijska kuhinja">
+            <h3 class="h4">Azijska kuhinja</h3>
+            <p class="mb-0">Aromatizirane juhe, wok jedi in street klasike iz Tajske, Japonske in Koreje.</p>
+          </article>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <article class="h-100">
+            <img src="img/hero-3.jpg" class="img-fluid rounded-3 mb-3 section-img" alt="Sladice">
+            <h3 class="h4">Sladice</h3>
+            <p class="mb-0">Kremne in sadne sladice, ki zaokrozijo vecer v festivalskem stilu.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="kuharji" class="container pb-5">
+      <div class="text-center mb-4">
+        <h2 class="fw-bold">Glavni kuharji</h2>
+      </div>
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6">
+          <div class="card h-100">
+            <img src="https://images.unsplash.com/photo-1607631568010-a87245c0daf8?auto=format&fit=crop&w=900&q=80" class="card-img-top chef-img" alt="Kuhar Luka Novak">
+            <div class="card-body">
+              <h3 class="card-title h5">Luka Novak</h3>
+              <p class="card-text mb-0"><strong>Specialiteta:</strong> Mojster za rebrca in dimljene burgerje.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <div class="card h-100">
+            <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=900&q=80" class="card-img-top chef-img" alt="Kuharica Nina Kralj">
+            <div class="card-body">
+              <h3 class="card-title h5">Nina Kralj</h3>
+              <p class="card-text mb-0"><strong>Specialiteta:</strong> Azijski wok in domaci bao buns.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <div class="card h-100">
+            <img src="https://images.unsplash.com/photo-1566554273541-37a9ca77b91f?auto=format&fit=crop&w=900&q=80" class="card-img-top chef-img" alt="Kuhar Mark Zupan">
+            <div class="card-body">
+              <h3 class="card-title h5">Mark Zupan</h3>
+              <p class="card-text mb-0"><strong>Specialiteta:</strong> Kreativne sladice in festivalski mini deserti.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-dark text-light py-4 mt-5">
+    <div class="container">
+      <div class="row align-items-center gy-3">
+        <div class="col-md-8 text-center text-md-start">
+          <small>&copy; <span id="year"></span> Festival Ulicnih Okusov. Vse pravice pridrzane.</small>
+        </div>
+        <div class="col-md-4 text-center text-md-end">
+          <a class="text-light me-3 fs-4" href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a class="text-light me-3 fs-4" href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a class="text-light fs-4" href="#" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
